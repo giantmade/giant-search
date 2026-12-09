@@ -6,7 +6,9 @@ mixin class to make indexing other model types, such as CMS plugin classes simpl
 
 ## Installation
 
-Install `giant-search` via your chosen Python dependency manager, `poetry`, `pip` etc.
+Install `giant-search` via your chosen Python dependency manager, `uv`, `pip` etc. For example:
+
+    $ uv add giant-search
 
 ## Configuration
 
@@ -162,14 +164,10 @@ Do remmember to update the version number in pyproject and add the summary of ch
    CHANGELOG.md
 
 ```dotenv
-   $ poetry build
+   $ uv build
 ```
 
-PyPi now prefers API Token authorisation. 
+PyPi now prefers API Token authorisation, so publish with your token:
 ```dotenv
-   $ poetry config pypi-token.pypi <token>
-```
-And finally
-```dotenv
-   $ poetry publish
+   $ uv publish --token <token>
 ```
